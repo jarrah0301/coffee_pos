@@ -1,4 +1,4 @@
-const CACHE_NAME = "coffee-pos-shell-v1-20261221";
+const CACHE_NAME = "coffee-pos-shell-v1-1-20261221";
 const BASE = self.registration.scope;
 const CORE_FILES = [
   BASE,
