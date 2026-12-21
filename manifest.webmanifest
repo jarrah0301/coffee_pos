@@ -1,1 +1,25 @@
-{"name":"Coffee POS 離線點餐系統","short_name":"Coffee POS","lang":"zh-TW","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#f7f3ed","theme_color":"#49372b","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "Coffee POS",
+  "short_name": "Coffee POS",
+  "description": "咖啡店離線點餐與營業紀錄",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3ed",
+  "theme_color": "#49372b",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
